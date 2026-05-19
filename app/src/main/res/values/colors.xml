@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Primary Premium Palette -->
+    <color name="primary">#6366F1</color> <!-- Sleek Indigo -->
+    <color name="primary_variant">#4F46E5</color> <!-- Darker Indigo -->
+    <color name="accent">#10B981</color> <!-- Emerald Accent -->
+    
+    <!-- Backgrounds -->
+    <color name="bg_light">#F8FAFC</color> <!-- Slate 50 -->
+    <color name="bg_card">#FFFFFF</color>
+    
+    <!-- Gradients -->
+    <color name="gradient_start">#6366F1</color>
+    <color name="gradient_center">#8B5CF6</color>
+    <color name="gradient_end">#EC4899</color> <!-- Vivid Pinkish Purple -->
+    
+    <!-- Neutral Text & Borders -->
+    <color name="text_primary">#0F172A</color> <!-- Slate 900 -->
+    <color name="text_secondary">#64748B</color> <!-- Slate 500 -->
+    <color name="border_color">#E2E8F0</color> <!-- Slate 200 -->
+    
+    <!-- Dialog & Action Utilities -->
+    <color name="danger">#EF4444</color> <!-- Rose 500 -->
+    <color name="danger_hover">#DC2626</color> <!-- Rose 600 -->
+</resources>
